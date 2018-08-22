@@ -1,3 +1,3 @@
 Sov is the new name of the Sneer project.
 
-All content will eventually be migrated from http://sneer.me
+All content is still there but will soon be migrated from http://sneer.me
